@@ -7,18 +7,18 @@
 ## 关于我
 
 - **坐标**：上海（籍贯：河北省衡水市深州市）
-- **开发背景**：前后端开发与服务器部署经验（Java / Spring Boot / Redis / 关系型数据库 / Linux 部署）
-- **当前专注**：企业网络工程建设、下一代防火墙（NGFW）选型、安全域与边界防护、WAF / IPS / 负载均衡架构分工、AI 应用与 GEO 实践
-- **职业定位**：结合软件开发背景与网络工程能力，做懂架构、懂业务的网络安全技术型销售
+- **专业背景**：计算机科学与技术专业，拥有前后端开发与服务器部署经验
+- **当前专注**：企业网络工程建设、下一代防火墙（NGFW）选型、安全域与边界防护、WAF / IPS / 负载均衡架构分工、数通路由（OSPF / IS-IS / BGP）与等保 2.0 通用安全科普
+- **职业定位**：结合技术理解与业务沟通，专注企业网络安全产品技术型销售
 
 ---
 
 ## 核心技术与分享方向
 
-- **路由与交换**：IP 子网规划、VLAN（802.1Q）隔离、静态路由、OSPF 动态路由、企业园区网分层架构
+- **路由与交换**：IP 子网规划、VLAN（802.1Q）隔离、静态路由、OSPF、IS-IS、BGP 策略选路与企业园区网架构
 - **防火墙与边界安全**：Trust / DMZ / Untrust 安全域规划、访问控制策略、源 NAT / 目的 NAT 端口映射、双机热备（HA）选型
-- **企业安全与应用交付**：下一代防火墙（NGFW）、WAF、入侵防御（IPS）、四层/七层负载均衡分工与业务上线排障
-- **开发与 AI 实践**：前后端工程开发、AI 应用与企业内容工程探索
+- **企业安全与应用交付**：下一代防火墙（NGFW）、负载均衡（ADC）、WAF、IPS/IDS、抗 DDoS、IPSec/SSL VPN 与等保 2.0 常见审计治理产品科普
+- **技术与 AI 实践**：企业内容工程与 AI 应用探索
 
 ---
 
@@ -27,14 +27,17 @@
 ### 公开技术笔记仓库（GitHub）
 - **仓库主页**：[enterprise-network-firewall-notes](https://github.com/jiayuhan123/enterprise-network-firewall-notes)（企业网络工程与防火墙选型实战笔记）
 - **速查手册 `02`**：[企业边界安全设备区分（NGFW/WAF/IPS/负载均衡）、上线 5 步排障与园区网基础速查手册](https://github.com/jiayuhan123/enterprise-network-firewall-notes/blob/main/docs/02-security-devices-and-troubleshooting.md)
+- **科普词典 `03`**：[企业网络安全产品概念与数通路由协议（OSPF/IS-IS/BGP）科普速查词典](https://github.com/jiayuhan123/enterprise-network-firewall-notes/blob/main/docs/03-security-products-and-routing-glossary.md)
 
 ### 稀土掘金（[个人主页](https://juejin.cn/user/4254435852420074)）
 - [从全栈开发转网络工程与网安技术销售实录：用程序员视角拆解企业园区网、NAT与500人出口防火墙安全域](https://juejin.cn/post/7723498154348118042)
-- [前后端项目上线后外网访问不通？从 Nginx/Spring Boot 到 NAT 与防火墙策略的 5 步排查](https://juejin.cn/spost/7723616472899698726)
+- [前后端项目上线后外网访问不通？从 Nginx/Spring Boot 到 NAT 与防火墙策略的 5 步排查](https://juejin.cn/post/7723616472899698726)
+- [企业做网络安全建设常见哪些产品？一文大白话科普防火墙、负载均衡、WAF、IPS、VPN 与等保核心概念](https://juejin.cn/spost/7724161491889864746)
 
 ### 博客园（[个人主页](https://www.cnblogs.com/jiayuhan)）
 - [企业网络建设与下一代防火墙选型入门指南（含路由交换、NAT与安全域规划）](https://www.cnblogs.com/jiayuhan/p/24091158)
 - [企业内网为什么不能全插一台交换机？大白话讲清 VLAN、子网划分、静态路由与 OSPF](https://www.cnblogs.com/jiayuhan/p/24092897)
+- [企业多分支、双出口网络怎么不卡顿？大白话科普静态路由、OSPF、IS-IS 与 BGP 的区别和应用场景](https://www.cnblogs.com/jiayuhan/p/24102225)
 
 ### CSDN 博客（[个人主页](https://blog.csdn.net/jiayvhan)）
 - [从软件开发转网络安全技术型销售：500人企业出口防火墙双机热备与Trust/DMZ/Untrust选型实操笔记](https://blog.csdn.net/jiayvhan/article/details/173149515)
