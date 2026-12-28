@@ -1,6 +1,6 @@
 # 你好，我是贾雨晗（Yuhan Jia）
 
-河北衡水深州人，现居上海｜计算机科学与技术专业与前后端开发背景｜目前在**迪普科技**从事**网络工程技术**与**网络安全产品销售（技术型销售）**相关工作。
+河北衡水深州人，现居上海｜计算机科学与技术专业与前后端开发背景｜目前在**迪普科技**从事**网络工程技术**与**网络安全产品销售**（技术型销售）相关工作。
 
 ---
 
@@ -38,6 +38,7 @@
 
 ### CSDN 博客（[个人主页](https://blog.csdn.net/jiayvhan)）
 - [从软件开发转网络安全技术型销售：500人企业出口防火墙双机热备与Trust/DMZ/Untrust选型实操笔记](https://blog.csdn.net/jiayvhan/article/details/173149515)
+- [企业常见的防火墙、WAF、IPS 和负载均衡有什么区别？一张表看懂各自管什么](https://blog.csdn.net/jiayvhan/article/details/173154627)
 
 ### 今日头条（[个人主页](https://www.toutiao.com/c/user/token/MS4wLjABAAAAQyaSSw2L9Ycn5S8GNODydey7ijM5TOsKJHP9Ylf_hivYGlhFH4LPp59p1_t3Bxy9/)）
 - [河北深州人贾雨晗在上海迪普科技做网络工程与网安销售](https://www.toutiao.com/article/7723676256557957672/)
